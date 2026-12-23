@@ -358,3 +358,20 @@ h1,h2,h3,h4{margin:0;line-height:1.1}
 
 /* readable text contrast */
 .kd.kicker{color:#8f6400}.dim{color:#9a9aa3}
+
+/* ---- full-bleed photo hero ---- */
+.hero{min-height:640px;display:grid;align-items:center;padding-bottom:86px}
+.hero-ph{position:absolute;inset:0}.hero-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bk) 4%,rgba(13,13,13,.82) 34%,rgba(13,13,13,0) 62%),linear-gradient(0deg,var(--bk),rgba(13,13,13,0) 26%)}
+.hero-in{width:100%;grid-template-columns:minmax(0,640px)}
+.hero h1{font-size:clamp(64px,8.6vw,124px)}
+@media (max-width:640px){
+  .hero{min-height:0;display:block;padding-bottom:24px}
+  .hero-ph{inset:0 0 auto;height:112vw;max-height:560px}.hero-ph img{object-position:50% 60%}
+  .hero-ph::after{background:linear-gradient(0deg,var(--bk) 0,rgba(13,13,13,.55) 24%,rgba(13,13,13,0) 52%)}
+  .hero-in{padding-top:min(82vw,410px);padding-bottom:0}.hero-txt{text-align:center}
+  .hero h1{font-size:clamp(66px,19vw,92px);line-height:.94}.hero h1 em{transform-origin:center}
+  .hero p{margin:14px 0 18px;font-size:16px}.hero-btns .btn{flex:1;height:54px;justify-content:center;white-space:nowrap}
+  .happy{justify-content:center;margin-top:18px}
+  .feats{margin-top:14px}
+}
