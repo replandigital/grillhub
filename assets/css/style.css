@@ -355,3 +355,6 @@ h1,h2,h3,h4{margin:0;line-height:1.1}
   .sheet-side.is-open{transform:none}
   .toast{top:auto;bottom:calc(var(--tabbar) + 84px)}
 }
+
+/* readable text contrast */
+.kd.kicker{color:#8f6400}.dim{color:#9a9aa3}

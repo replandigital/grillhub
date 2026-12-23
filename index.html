@@ -9,8 +9,9 @@
 <link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800&family=Caveat:wght@700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800&family=Caveat:wght@700&display=swap"></noscript>
+<link rel="stylesheet" href="assets/css/style.css?v=20261223">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -180,7 +181,7 @@
       <div><h2 class="h3 h3-w">What Our Customers Say</h2><p class="sub sub-w">Real people. Real burgers. Real happiness.</p></div>
       <div class="arrows"><button class="rnd" data-rev="-1" aria-label="Previous"><svg class="ic"><use href="#i-left"/></svg></button><button class="rnd" data-rev="1" aria-label="Next"><svg class="ic"><use href="#i-right"/></svg></button></div>
     </div>
-    <div class="rev-rail" id="revRail"></div>
+    <div class="rev-rail" id="revRail" tabindex="0" role="group" aria-label="Customer reviews"></div>
   </div>
 </section>
 </main>
@@ -192,13 +193,13 @@
       <p>Serving delicious burgers, sandwiches and more. Fresh ingredients, great taste and unforgettable moments.</p>
       <div class="soc"><a href="#" aria-label="Facebook"><svg class="ic"><use href="#i-fb"/></svg></a><a href="#" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a><a href="#" aria-label="TikTok"><svg class="ic"><use href="#i-tt"/></svg></a><a href="#" aria-label="YouTube"><svg class="ic"><use href="#i-yt"/></svg></a></div>
     </div>
-    <div><h4>Quick Links</h4><a href="#top">Home</a><a href="#menu">Menu</a><a href="#deals">Deals</a><a href="#about">About</a><button data-open="orders">My Orders</button></div>
-    <div><h4>Contact Us</h4>
+    <div><h4 role="heading" aria-level="2">Quick Links</h4><a href="#top">Home</a><a href="#menu">Menu</a><a href="#deals">Deals</a><a href="#about">About</a><button data-open="orders">My Orders</button></div>
+    <div><h4 role="heading" aria-level="2">Contact Us</h4>
       <p><svg class="ic"><use href="#i-phone"/></svg>+20 100 123 4567</p>
       <p><svg class="ic"><use href="#i-mail"/></svg>info@grillhub.com</p>
       <p><svg class="ic"><use href="#i-pin"/></svg>123 Food Street,<br>Cairo, Egypt</p>
     </div>
-    <div><h4>Newsletter</h4><p class="dim">Get the latest deals and offers.</p>
+    <div><h4 role="heading" aria-level="2">Newsletter</h4><p class="dim">Get the latest deals and offers.</p>
       <form class="nl" id="nlForm" novalidate><input id="nlEmail" type="email" placeholder="Your email" aria-label="Email"><button>Subscribe</button></form>
       <small class="msg" id="nlOut" role="status"></small>
     </div>
@@ -230,6 +231,6 @@
 <div class="toast" id="toast" role="status"></div>
 
 <script src="assets/js/data.js"></script>
-<script src="assets/js/app.js"></script>
+<script src="assets/js/app.js?v=20261223"></script>
 </body>
 </html>
