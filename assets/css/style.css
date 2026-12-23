@@ -375,3 +375,4 @@ h1,h2,h3,h4{margin:0;line-height:1.1}
   .happy{justify-content:center;margin-top:18px}
   .feats{margin-top:14px}
 }
+@media (max-width:640px){.hero .kicker{justify-content:center;width:100%;text-align:center}.hero h1 em{font-size:.86em;white-space:nowrap}}
